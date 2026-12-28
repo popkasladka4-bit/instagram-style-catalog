@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project structure
+
+- Keep products in `src/lib/products.ts` and the shop name, WhatsApp number and currency in `src/lib/shop.ts`; components read from them, so each value changes in one place.
+- Give each product card the `--tone-*` token sampled from its photo's backdrop, so photo and caption read as one block.
