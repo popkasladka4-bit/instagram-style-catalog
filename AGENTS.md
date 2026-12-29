@@ -31,5 +31,4 @@ use the editor.
 
 ## Project structure
 
-- Keep products in `src/lib/products.ts` and the shop name, WhatsApp number and currency in `src/lib/shop.ts`; components read from them, so each value changes in one place.
-- Give each product card the `--tone-*` token sampled from its photo's backdrop, so photo and caption read as one block.
+- Catalog content (products, categories, WhatsApp number, order-link and filter logic) lives in `src/lib/products.ts`; pages only render it. Why: one place to edit goods and prices.
